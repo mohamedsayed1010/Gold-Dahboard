@@ -1,0 +1,32 @@
+{
+  "gold": [
+    { "month": "Jan_2025", "price": 2801 },
+    { "month": "Feb_2025", "price": 2858 },
+    { "month": "Mar_2025", "price": 3123 },
+    { "month": "Apr_2025", "price": 3288 },
+    { "month": "May_2025", "price": 3289 },
+    { "month": "Jun_2025", "price": 3303 },
+    { "month": "Jul_2025", "price": 3290 },
+    { "month": "Aug_2025", "price": 3448 },
+    { "month": "Sep_2025", "price": 3858 },
+    { "month": "Oct_2025", "price": 4024 },
+    { "month": "Nov_2025", "price": 4230 },
+    { "month": "Dec_2025", "price": 4315 },
+    { "month": "Jan_2026", "price": 4604 }
+  ],
+  "silver": [
+    { "month": "Jan_2025", "price": 31.3037 },
+    { "month": "Feb_2025", "price": 31.1524 },
+    { "month": "Mar_2025", "price": 34.07 },
+    { "month": "Apr_2025", "price": 32.62 },
+    { "month": "May_2025", "price": 32.995 },
+    { "month": "Jun_2025", "price": 36 },
+    { "month": "Jul_2025", "price": 36.765 },
+    { "month": "Aug_2025", "price": 39.695 },
+    { "month": "Sep_2025", "price": 46.695 },
+    { "month": "Oct_2025", "price": 48.93 },
+    { "month": "Nov_2025", "price": 56.405 },
+    { "month": "Dec_2025", "price": 71.2928 },
+    { "month": "Jan_2026", "price": 85 }
+  ]
+}
